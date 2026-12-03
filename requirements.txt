@@ -1,0 +1,8 @@
+torch>=2.0
+botorch>=0.10
+gpytorch>=1.11
+pymoo>=0.6
+numpy<2 ; python_version < "3.10"
+numpy
+pandas
+matplotlib
